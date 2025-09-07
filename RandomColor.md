@@ -12,5 +12,5 @@ exemple:
 * xs terracolor 0.1 241 0.2 201 0 15
 ***
 
-![](https://github.com/phoenixnoirdev/magicavoxel-shader_TerraColor/blob/main/Screen/Randomcolor/Randomcolor_0.png?raw=true)
-![](https://github.com/phoenixnoirdev/magicavoxel-shader_TerraColor/blob/main/Screen/Randomcolor/Randomcolor_1.png?raw=true)
+![](https://github.com/phoenixnoirdev/Magicavoxel_Shader/blob/main/Screen/RandomColor/Randomcolor_0.png?raw=true?raw=true)
+![](https://github.com/phoenixnoirdev/Magicavoxel_Shader/blob/main/Screen/RandomColor/Randomcolor_1.png?raw=true?raw=true)
