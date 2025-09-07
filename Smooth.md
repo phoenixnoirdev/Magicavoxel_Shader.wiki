@@ -4,13 +4,7 @@ Il comble aussi les blocks vide ayant faces X positif et negatif ou les faces Y 
 
 ***
 Commande:
-* xs smooth
-***
-
-
-***
-exemple: 
-* xs smooth
+* Utilisable directement via l'interface de MagicaVoxel, il suffit juste de le lancer
 ***
 
 ![](https://github.com/phoenixnoirdev/magicavoxel-shader/blob/main/Screen/Smooth/smooth%200.png?raw=true)
