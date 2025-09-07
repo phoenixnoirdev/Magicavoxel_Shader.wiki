@@ -3,14 +3,9 @@ Efface tout les block dont la face supérieure n'est pas en contacte avec de l'a
 
 ***
 Commande:
-* xs underclean
+* Utilisable directement via l'interface de MagicaVoxel, il suffit juste de le lancer
 ***
 
-
-***
-exemple: 
-* xs underclean
-***
 
 ![](https://github.com/phoenixnoirdev/magicavoxel-shader_TerraColor/blob/main/Screen/Underclean/Underclean_0.png?raw=true)
 ![](https://github.com/phoenixnoirdev/magicavoxel-shader_TerraColor/blob/main/Screen/Underclean/Underclean_1.png?raw=true)
